@@ -1,206 +1,354 @@
-2025-12-22 22:48:39.314 [info] [main] Log level: Info
-2025-12-22 22:48:39.314 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
-2025-12-22 22:48:39.314 [info] [main] Using git "2.52.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
-2025-12-22 22:48:39.314 [info] [Model][doInitialScan] Initial repository scan started
-2025-12-22 22:48:39.343 [info] > git rev-parse --show-toplevel [84ms]
-2025-12-22 22:48:39.582 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [219ms]
-2025-12-22 22:48:39.656 [info] [Model][openRepository] Opened repository (path): c:\Users\TANISHA\OneDrive\Desktop
-2025-12-22 22:48:39.657 [info] [Model][openRepository] Opened repository (real path): c:\Users\TANISHA\OneDrive\Desktop
-2025-12-22 22:48:39.657 [info] [Model][openRepository] Opened repository (kind): repository
-2025-12-22 22:48:39.965 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [240ms]
-2025-12-22 22:48:39.965 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:48:39.965 [info] > git rev-parse --show-toplevel [266ms]
-2025-12-22 22:48:39.967 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
-2025-12-22 22:48:39.968 [info] > git config --get commit.template [280ms]
-2025-12-22 22:48:40.399 [info] > git status -z -uall [420ms]
-2025-12-22 22:48:40.403 [info] > git rev-parse --show-toplevel [378ms]
-2025-12-22 22:48:40.404 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z -n51 --shortstat --follow -- c:\Users\TANISHA\OneDrive\Desktop\currency converter\frontend [397ms]
-2025-12-22 22:48:40.405 [info] fatal: your current branch 'master' does not have any commits yet
-2025-12-22 22:48:40.434 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [443ms]
-2025-12-22 22:48:40.513 [info] > git show --textconv :currency converter/frontend [180ms]
-2025-12-22 22:48:40.513 [info] > git ls-files --stage -- currency converter/frontend [167ms]
-2025-12-22 22:48:40.565 [info] > git check-ignore -v -z --stdin [252ms]
-2025-12-22 22:48:40.582 [info] > git hash-object -t tree /dev/null [149ms]
-2025-12-22 22:48:40.589 [info] > git rev-parse --show-toplevel [92ms]
-2025-12-22 22:48:40.589 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [118ms]
-2025-12-22 22:48:40.589 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:48:40.590 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
-2025-12-22 22:48:40.648 [info] > git hash-object -t tree /dev/null [99ms]
-2025-12-22 22:48:40.648 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/TANISHA/OneDrive/Desktop/currency%20converter/frontend.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CTANISHA%5C%5COneDrive%5C%5CDesktop%5C%5Ccurrency%20converter%5C%5Cfrontend%22%2C%22ref%22%3A%22%22%7D
-2025-12-22 22:48:40.648 [info] > git hash-object -t tree /dev/null [115ms]
-2025-12-22 22:48:40.648 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/TANISHA/OneDrive/Desktop/currency%20converter/frontend.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CTANISHA%5C%5COneDrive%5C%5CDesktop%5C%5Ccurrency%20converter%5C%5Cfrontend%22%2C%22ref%22%3A%22%22%7D
-2025-12-22 22:48:40.649 [info] > git config --get commit.template [141ms]
-2025-12-22 22:48:40.732 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [129ms]
-2025-12-22 22:48:40.732 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:48:40.845 [info] > git status -z -uall [99ms]
-2025-12-22 22:48:40.850 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [91ms]
-2025-12-22 22:48:40.875 [info] > git fetch [1220ms]
-2025-12-22 22:48:40.972 [info] > git config --get commit.template [98ms]
-2025-12-22 22:48:40.976 [info] > git config --get commit.template [86ms]
-2025-12-22 22:48:40.995 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [82ms]
-2025-12-22 22:48:40.995 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:48:41.014 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [83ms]
-2025-12-22 22:48:41.014 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:48:41.117 [info] > git status -z -uall [92ms]
-2025-12-22 22:48:41.134 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [96ms]
-2025-12-22 22:48:41.767 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z -n51 --shortstat --follow -- c:\Users\TANISHA\OneDrive\Desktop\currency converter\frontend [75ms]
-2025-12-22 22:48:41.767 [info] fatal: your current branch 'master' does not have any commits yet
-2025-12-22 22:48:42.922 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z -n51 --shortstat --follow -- c:\Users\TANISHA\OneDrive\Desktop\currency converter\frontend [115ms]
-2025-12-22 22:48:42.922 [info] fatal: your current branch 'master' does not have any commits yet
-2025-12-22 22:48:45.039 [info] > git config --get commit.template [98ms]
-2025-12-22 22:48:45.054 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [92ms]
-2025-12-22 22:48:45.054 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:48:45.154 [info] > git status -z -uall [86ms]
-2025-12-22 22:48:45.164 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [85ms]
-2025-12-22 22:48:50.266 [info] > git config --get commit.template [84ms]
-2025-12-22 22:48:50.279 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [83ms]
-2025-12-22 22:48:50.279 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:48:50.369 [info] > git status -z -uall [77ms]
-2025-12-22 22:48:50.381 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [74ms]
-2025-12-22 22:49:02.581 [info] > git check-ignore -v -z --stdin [111ms]
-2025-12-22 22:49:25.101 [info] > git config --get commit.template [88ms]
-2025-12-22 22:49:25.128 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [92ms]
-2025-12-22 22:49:25.128 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:49:25.245 [info] > git status -z -uall [101ms]
-2025-12-22 22:49:25.248 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [83ms]
-2025-12-22 22:49:31.211 [info] > git config --get commit.template [80ms]
-2025-12-22 22:49:31.227 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [78ms]
-2025-12-22 22:49:31.227 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:49:38.458 [info] [main] Log level: Info
-2025-12-22 22:49:38.458 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
-2025-12-22 22:49:38.458 [info] [main] Using git "2.52.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
-2025-12-22 22:49:38.459 [info] [Model][doInitialScan] Initial repository scan started
-2025-12-22 22:49:38.514 [info] > git rev-parse --show-toplevel [78ms]
-2025-12-22 22:49:39.093 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [345ms]
-2025-12-22 22:49:39.115 [info] [Model][openRepository] Opened repository (path): c:\Users\TANISHA\OneDrive\Desktop
-2025-12-22 22:49:39.115 [info] [Model][openRepository] Opened repository (real path): c:\Users\TANISHA\OneDrive\Desktop
-2025-12-22 22:49:39.115 [info] [Model][openRepository] Opened repository (kind): repository
-2025-12-22 22:49:39.118 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
-2025-12-22 22:49:39.326 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [107ms]
-2025-12-22 22:49:39.326 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:49:39.327 [info] > git rev-parse --show-toplevel [151ms]
-2025-12-22 22:49:39.327 [info] > git config --get commit.template [166ms]
-2025-12-22 22:49:39.424 [info] > git status -z -uall [85ms]
-2025-12-22 22:49:39.436 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [83ms]
-2025-12-22 22:49:39.571 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [106ms]
-2025-12-22 22:49:39.571 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:49:39.571 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
-2025-12-22 22:49:39.584 [info] > git config --get commit.template [100ms]
-2025-12-22 22:49:39.609 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [103ms]
-2025-12-22 22:49:39.609 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:49:39.699 [info] > git status -z -uall [79ms]
-2025-12-22 22:49:39.709 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [77ms]
-2025-12-22 22:49:39.819 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [78ms]
-2025-12-22 22:49:39.819 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:49:39.819 [info] > git config --get commit.template [93ms]
-2025-12-22 22:49:39.902 [info] > git status -z -uall [72ms]
-2025-12-22 22:49:39.922 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [77ms]
-2025-12-22 22:49:40.399 [info] > git fetch [1284ms]
-2025-12-22 22:49:40.547 [info] > git config --get commit.template [132ms]
-2025-12-22 22:49:40.553 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [124ms]
-2025-12-22 22:49:40.553 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:49:40.653 [info] > git status -z -uall [84ms]
-2025-12-22 22:49:40.662 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [79ms]
-2025-12-22 22:49:42.970 [info] > git config --get commit.template [102ms]
-2025-12-22 22:49:42.982 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [85ms]
-2025-12-22 22:49:42.982 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:49:43.077 [info] > git status -z -uall [83ms]
-2025-12-22 22:49:43.092 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [86ms]
-2025-12-22 22:49:49.318 [info] > git show --textconv :currency conveter java/java [98ms]
-2025-12-22 22:49:49.330 [info] > git ls-files --stage -- currency conveter java/java [95ms]
-2025-12-22 22:49:49.400 [info] > git hash-object -t tree /dev/null [70ms]
-2025-12-22 22:49:49.400 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/TANISHA/OneDrive/Desktop/currency%20conveter%20java/java.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CTANISHA%5C%5COneDrive%5C%5CDesktop%5C%5Ccurrency%20conveter%20java%5C%5Cjava%22%2C%22ref%22%3A%22%22%7D
-2025-12-22 22:49:49.410 [info] > git hash-object -t tree /dev/null [68ms]
-2025-12-22 22:49:49.410 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/TANISHA/OneDrive/Desktop/currency%20conveter%20java/java.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5CTANISHA%5C%5COneDrive%5C%5CDesktop%5C%5Ccurrency%20conveter%20java%5C%5Cjava%22%2C%22ref%22%3A%22%22%7D
-2025-12-22 22:49:49.582 [info] > git check-ignore -v -z --stdin [78ms]
-2025-12-22 22:49:50.238 [info] > git config --get commit.template [98ms]
-2025-12-22 22:49:50.269 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [97ms]
-2025-12-22 22:49:50.269 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:49:50.370 [info] > git status -z -uall [89ms]
-2025-12-22 22:49:50.380 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [86ms]
-2025-12-22 22:50:05.173 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [73ms]
-2025-12-22 22:50:05.173 [info] fatal: bad revision 'refs/heads/master'
-2025-12-22 22:50:05.174 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/master"],"limit":50,"skip":0}': Failed to execute git {
-  "exitCode": 128,
-  "gitCommand": "log",
-  "stdout": "",
-  "stderr": "fatal: bad revision 'refs/heads/master'\n"
-}
-2025-12-22 22:50:05.802 [info] > git check-ignore -v -z --stdin [97ms]
-2025-12-22 22:50:15.931 [info] > git push [84ms]
-2025-12-22 22:50:15.931 [info] fatal: The current branch master has no upstream branch.
-To push the current branch and set the remote as upstream, use
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter - Real-Time Exchange Rates</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    git push --set-upstream trupthi master
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
 
-To have this happen automatically for branches without a tracking
-upstream, see 'push.autoSetupRemote' in 'git help config'.
-2025-12-22 22:50:16.034 [info] > git config --get commit.template [87ms]
-2025-12-22 22:50:16.036 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [73ms]
-2025-12-22 22:50:16.036 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:50:16.128 [info] > git status -z -uall [80ms]
-2025-12-22 22:50:16.138 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [74ms]
-2025-12-22 22:50:16.391 [info] > git push -u trupthi master [235ms]
-2025-12-22 22:50:16.391 [info] error: src refspec master does not match any
-error: failed to push some refs to 'https://github.com/Trupthi606/Currency-Converter.git'
-2025-12-22 22:50:16.510 [info] > git config --get commit.template [97ms]
-2025-12-22 22:50:16.519 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [87ms]
-2025-12-22 22:50:16.519 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:50:16.613 [info] > git status -z -uall [81ms]
-2025-12-22 22:50:16.633 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [82ms]
-2025-12-22 22:50:55.147 [info] > git -c user.useConfigOnly=true commit --quiet [97ms]
-2025-12-22 22:50:55.148 [info] Author identity unknown
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            width: 100%;
+            backdrop-filter: blur(10px);
+        }
 
-*** Please tell me who you are.
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
 
-Run
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
 
-  git config --global user.email "you@example.com"
-  git config --global user.name "Your Name"
+        .converter-box {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
 
-to set your account's default identity.
-Omit --global to set the identity only in this repository.
+        .input-group {
+            margin-bottom: 20px;
+        }
 
-fatal: no email was given and auto-detection is disabled
-2025-12-22 22:50:55.265 [info] > git config --get-all user.name [89ms]
-2025-12-22 22:50:55.382 [info] > git config --get commit.template [98ms]
-2025-12-22 22:50:55.394 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [91ms]
-2025-12-22 22:50:55.394 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:50:55.495 [info] > git status -z -uall [87ms]
-2025-12-22 22:50:55.518 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [88ms]
-2025-12-22 22:50:59.113 [info] > git config --get commit.template [98ms]
-2025-12-22 22:50:59.131 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [91ms]
-2025-12-22 22:50:59.132 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:50:59.233 [info] > git status -z -uall [84ms]
-2025-12-22 22:50:59.245 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [79ms]
-2025-12-22 22:51:13.592 [info] > git -c user.useConfigOnly=true commit --quiet [134ms]
-2025-12-22 22:51:13.592 [info] Author identity unknown
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 600;
+            font-size: 14px;
+        }
 
-*** Please tell me who you are.
+        input, select {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            background: white;
+        }
 
-Run
+        input:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
 
-  git config --global user.email "you@example.com"
-  git config --global user.name "Your Name"
+        input[type="number"] {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+        }
 
-to set your account's default identity.
-Omit --global to set the identity only in this repository.
+        .swap-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            margin: 15px 0;
+        }
 
-fatal: no email was given and auto-detection is disabled
-2025-12-22 22:51:13.693 [info] > git config --get-all user.name [81ms]
-2025-12-22 22:51:13.806 [info] > git config --get commit.template [94ms]
-2025-12-22 22:51:13.822 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [87ms]
-2025-12-22 22:51:13.822 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:51:13.925 [info] > git status -z -uall [85ms]
-2025-12-22 22:51:13.934 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [75ms]
-2025-12-22 22:51:17.291 [info] > git config --get commit.template [117ms]
-2025-12-22 22:51:17.304 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [112ms]
-2025-12-22 22:51:17.304 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:51:17.413 [info] > git status -z -uall [94ms]
-2025-12-22 22:51:17.429 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [92ms]
-2025-12-22 22:51:25.541 [info] > git config --get commit.template [102ms]
-2025-12-22 22:51:25.543 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/master refs/remotes/master [84ms]
-2025-12-22 22:51:25.543 [warning] [Git][getBranch] No such branch: master
-2025-12-22 22:51:25.652 [info] > git status -z -uall [93ms]
-2025-12-22 22:51:25.663 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [90ms]
+        .swap-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
 
+        .swap-btn:active {
+            transform: translateY(0);
+        }
+
+        .result {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 20px;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .result-amount {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .result-text {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .rate-info {
+            background: #e8eaf6;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            color: #667eea;
+            margin-top: 15px;
+        }
+
+        .spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #667eea;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin: 10px auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .error {
+            background: #ffebee;
+            color: #c62828;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            text-align: center;
+            display: none;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .result-amount {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💱 Currency Converter</h1>
+        <p class="subtitle">Real-time exchange rates</p>
+
+        <div class="converter-box">
+            <div class="input-group">
+                <label for="amount">Amount</label>
+                <input type="number" id="amount" value="1" min="0" step="0.01">
+            </div>
+
+            <div class="input-group">
+                <label for="fromCurrency">From</label>
+                <select id="fromCurrency">
+                    <option value="USD">USD - US Dollar</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="GBP">GBP - British Pound</option>
+                    <option value="JPY">JPY - Japanese Yen</option>
+                    <option value="AUD">AUD - Australian Dollar</option>
+                    <option value="CAD">CAD - Canadian Dollar</option>
+                    <option value="CHF">CHF - Swiss Franc</option>
+                    <option value="CNY">CNY - Chinese Yuan</option>
+                    <option value="INR">INR - Indian Rupee</option>
+                    <option value="MXN">MXN - Mexican Peso</option>
+                    <option value="BRL">BRL - Brazilian Real</option>
+                    <option value="ZAR">ZAR - South African Rand</option>
+                    <option value="KRW">KRW - South Korean Won</option>
+                    <option value="SGD">SGD - Singapore Dollar</option>
+                    <option value="NZD">NZD - New Zealand Dollar</option>
+                </select>
+            </div>
+
+            <button class="swap-btn" onclick="swapCurrencies()">⇅ Swap Currencies</button>
+
+            <div class="input-group">
+                <label for="toCurrency">To</label>
+                <select id="toCurrency">
+                    <option value="USD">USD - US Dollar</option>
+                    <option value="EUR" selected>EUR - Euro</option>
+                    <option value="GBP">GBP - British Pound</option>
+                    <option value="JPY">JPY - Japanese Yen</option>
+                    <option value="AUD">AUD - Australian Dollar</option>
+                    <option value="CAD">CAD - Canadian Dollar</option>
+                    <option value="CHF">CHF - Swiss Franc</option>
+                    <option value="CNY">CNY - Chinese Yuan</option>
+                    <option value="INR">INR - Indian Rupee</option>
+                    <option value="MXN">MXN - Mexican Peso</option>
+                    <option value="BRL">BRL - Brazilian Real</option>
+                    <option value="ZAR">ZAR - South African Rand</option>
+                    <option value="KRW">KRW - South Korean Won</option>
+                    <option value="SGD">SGD - Singapore Dollar</option>
+                    <option value="NZD">NZD - New Zealand Dollar</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Fetching exchange rates...</p>
+        </div>
+
+        <div class="error" id="error"></div>
+
+        <div class="result" id="result" style="display: none;">
+            <div class="result-amount" id="resultAmount">0.00</div>
+            <div class="result-text" id="resultText"></div>
+        </div>
+
+        <div class="rate-info" id="rateInfo" style="display: none;">
+            <strong>Exchange Rate:</strong> <span id="rate"></span>
+        </div>
+    </div>
+
+    <script>
+        let exchangeRates = {};
+        const API_URL = 'https://api.exchangerate-api.com/v4/latest/';
+
+        async function fetchExchangeRates(baseCurrency) {
+            try {
+                showLoading(true);
+                hideError();
+                const response = await fetch(API_URL + baseCurrency);
+                if (!response.ok) throw new Error('Failed to fetch rates');
+                const data = await response.json();
+                exchangeRates = data.rates;
+                showLoading(false);
+                return true;
+            } catch (error) {
+                showLoading(false);
+                showError('Unable to fetch exchange rates. Please try again later.');
+                return false;
+            }
+        }
+
+        async function convertCurrency() {
+            const amount = parseFloat(document.getElementById('amount').value);
+            const from = document.getElementById('fromCurrency').value;
+            const to = document.getElementById('toCurrency').value;
+
+            if (isNaN(amount) || amount < 0) {
+                showError('Please enter a valid amount');
+                return;
+            }
+
+            const success = await fetchExchangeRates(from);
+            if (!success) return;
+
+            const rate = exchangeRates[to];
+            const result = (amount * rate).toFixed(2);
+
+            document.getElementById('resultAmount').textContent = 
+                new Intl.NumberFormat('en-US', { 
+                    style: 'currency', 
+                    currency: to 
+                }).format(result);
+            
+            document.getElementById('resultText').textContent = 
+                `${amount} ${from} equals`;
+            
+            document.getElementById('rate').textContent = 
+                `1 ${from} = ${rate.toFixed(4)} ${to}`;
+            
+            document.getElementById('result').style.display = 'block';
+            document.getElementById('rateInfo').style.display = 'block';
+        }
+
+        function swapCurrencies() {
+            const fromSelect = document.getElementById('fromCurrency');
+            const toSelect = document.getElementById('toCurrency');
+            const temp = fromSelect.value;
+            fromSelect.value = toSelect.value;
+            toSelect.value = temp;
+            convertCurrency();
+        }
+
+        function showLoading(show) {
+            document.getElementById('loading').style.display = show ? 'block' : 'none';
+        }
+
+        function showError(message) {
+            const errorDiv = document.getElementById('error');
+            errorDiv.textContent = message;
+            errorDiv.style.display = 'block';
+            document.getElementById('result').style.display = 'none';
+            document.getElementById('rateInfo').style.display = 'none';
+        }
+
+        function hideError() {
+            document.getElementById('error').style.display = 'none';
+        }
+
+        document.getElementById('amount').addEventListener('input', convertCurrency);
+        document.getElementById('fromCurrency').addEventListener('change', convertCurrency);
+        document.getElementById('toCurrency').addEventListener('change', convertCurrency);
+
+        // Initial conversion
+        convertCurrency();
+    </script>
+</body>
+</html>
